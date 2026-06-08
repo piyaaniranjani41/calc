@@ -1,6 +1,6 @@
 import Calculator from "./calculator";
 
-import { evaluate } from "mathjs";
+
 
 
 function App() {
